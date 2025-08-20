@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard EcoCoco</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Importamos Chart.js desde CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Dashboard - Producción EcoCoco</h1>
+  </header>
+
+  <main>
+    <!-- Gráfica de barras -->
+    <section>
+      <h2>Producción mensual (unidades)</h2>
+      <canvas id="barChart"></canvas>
+    </section>
+
+    <!-- Gráfica de pastel -->
+    <section>
+      <h2>Distribución por producto</h2>
+      <canvas id="pieChart"></canvas>
+    </section>
+
+    <!-- Gráfica de líneas -->
+    <section>
+      <h2>Crecimiento de ventas</h2>
+      <canvas id="lineChart"></canvas>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
